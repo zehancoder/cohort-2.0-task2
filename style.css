@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Comfortaa:wght@300..700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: "Alan Sans", sans-serif;
+
+}
+
+body{
+  overflow-x: hidden;
+}
+
+
+
+/* header content */
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: linear-gradient(90deg, #1111114d, #333);
+  color: white;
+  position: fixed;
+  top: 0;
+}
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #00bfff;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #00bfff;
+}
+.btn {
+  background: #00bfff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #008ccc;
+}
+
+/*end header */
+
+/* landing page */
+
+.main{
+  position: absolute;
+  z-index: -99;
+  background-color: red;
+  width: 100vw;
+}
+
+.btnParent{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn2 {
+  background: #00bfff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+.btn2:hover {
+  background: #008ccc;
+}
+
+.sticky {
+  z-index: -11;
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background: url(https://images.unsplash.com/photo-1711591748676-f570a591f42a?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Alan Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+.content {
+  z-index: 99;
+  margin-bottom: 100px;
+}
+
+.content h1 {
+  font-size: 90px;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+/* ===== SECTION 2: SHOWCASE ===== */
+.showcase {
+
+  
+  width: 100vw;
+  background: #111;
+  padding: 80px 60px;
+  text-align: center;
+  z-index: 99;
+}
+
+.showcase h2 {
+  font-size: 36px;
+  color: #00bfff;
+  margin-bottom: 50px;
+}
+
+.cars {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.car-card {
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 300px;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+.car-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.car-card h3 {
+  margin: 15px 0;
+  color: white;
+}
+
+.car-card p {
+  color: #ccc;
+  padding: 0 15px 20px;
+  font-size: 14px;
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
+}
+
+
+@media (max-width: 800px) {
+    nav{
+      display: none;
+    }
+}
